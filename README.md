@@ -21,8 +21,8 @@ Automated cloud-connected biometric attendance system built for **EEE 416 (Micro
 
 | Circuit & Hardware | System Output |
 | :---: | :---: |
-| ![Circuit Diagram](./circuit.png) | ![LCD Response](./lcd.jpg) |
-| ![Prototype](./prototype.jpg) | ![Google Sheets Log](./sheet.jpg) |
+| ![Circuit Diagram](./circuit.PNG) | ![Hardware Setup](./hardware.PNG) |
+| ![RESULTS 1](./results_1.PNG) | ![RESULTS 2](./results_2.PNG) |
 
 ---
 
